@@ -1,0 +1,20 @@
+# Environment / secrets
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local database data
+postgres_data/
+*.db
+*.dump
